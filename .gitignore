@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+jobs/*
+!jobs/.gitkeep
+client_secret*.json
+token*.json
+.env
+*.tmp
+.venv-voice/
+assets/voice/
