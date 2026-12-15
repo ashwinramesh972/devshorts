@@ -1,0 +1,115 @@
+[
+  {
+    "id": "demo-dict-get",
+    "series": "concept",
+    "language": "python",
+    "status": "pending",
+    "title": "dict.get() vs [] in Python",
+    "hook": "One missing key, and your whole request crashes.",
+    "hook_text": "KEYERROR IN PROD",
+    "tags": [
+      "python",
+      "dictionaries"
+    ],
+    "scenes": [
+      {
+        "say": "Reading a key that isn't there raises a KeyError. [pause] In an API handler, that's a five hundred.",
+        "visual": {
+          "type": "code",
+          "code": "user = {\"name\": \"Asha\"}\nprint(user[\"email\"])",
+          "highlight": [
+            2
+          ],
+          "run": "KeyError: 'email'"
+        }
+      },
+      {
+        "say": "Use get, with a default. A missing key returns the default instead of crashing.",
+        "visual": {
+          "type": "compare",
+          "before": "email = user[\"email\"]",
+          "after": "email = user.get(\"email\", \"not set\")"
+        }
+      },
+      {
+        "say": "Use get when a key is optional. Use square brackets when it must exist.",
+        "visual": {
+          "type": "text",
+          "text": "Use .get() when a key is optional",
+          "sub": "Use [] when it must exist"
+        }
+      }
+    ]
+  },
+  {
+    "id": "demo-lesson-names",
+    "format": "long",
+    "week": 1,
+    "day": "mon",
+    "track": "Python",
+    "topic": "1.1",
+    "series": "concept",
+    "language": "python",
+    "title": "Demo lesson: names, not boxes",
+    "hook": "Two variables. One list. And Python just changed both of them.",
+    "hook_text": "ONE LIST, TWO NAMES",
+    "summary": "A short demo of the 16:9 lesson format.",
+    "tags": [
+      "python",
+      "mutability"
+    ],
+    "scenes": [
+      {
+        "say": "Chapter one. Names, not boxes.",
+        "visual": {
+          "type": "chapter",
+          "title": "Names, not boxes",
+          "sub": "What b = a really does"
+        }
+      },
+      {
+        "say": "Let's read this slowly. [line 1] Line one creates a list, and the name a points to it. [line 2] Line two. b equals a. [pause] This does not copy the list. b is just a second name for the same list. [line 3] So when we append three through b, [line 4] and then print a, [pause] we get one, two, three. [line 0] Two names. One list.",
+        "visual": {
+          "type": "code",
+          "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)  # [1, 2, 3]"
+        }
+      },
+      {
+        "say": "Quick check.",
+        "visual": {
+          "type": "chapter",
+          "title": "Quick check",
+          "sub": "Pause and predict"
+        }
+      },
+      {
+        "say": "This time, b is a slice copy. Read the code, and pick your answer. [pause 4] The answer is one, two. [pause] The slice made a brand new list, so a never changed.",
+        "visual": {
+          "type": "quiz",
+          "question": "What does this print?",
+          "code": "a = [1, 2]\nb = a[:]\nb.append(3)\nprint(a)",
+          "options": [
+            "[1, 2]",
+            "[1, 2, 3]",
+            "[3]",
+            "Error"
+          ],
+          "answer": 0,
+          "countdown": 4
+        }
+      },
+      {
+        "say": "Your assignment. [pause] Question one. Explain is versus equals, with an example of each. [pause] Question two. Why does a mutable default argument keep growing? [pause] Question three. Write a deep copy for nested lists. [pause] The answers are in the next video.",
+        "visual": {
+          "type": "assignment",
+          "questions": [
+            "Explain the difference between is and == with one example of each.",
+            "Why does def f(x, items=[]) keep growing between calls? Fix it.",
+            "Write a deep copy for nested lists without using copy.deepcopy."
+          ]
+        }
+      }
+    ],
+    "status": "pending"
+  }
+]

@@ -1,0 +1,883 @@
+{
+ "script": {
+  "id": "demo-dict-get",
+  "title": "dict.get() vs [] in Python",
+  "hook": "One missing key, and your whole request crashes.",
+  "hook_words": [
+   "One",
+   "missing",
+   "key,",
+   "and",
+   "your",
+   "whole",
+   "request",
+   "crashes."
+  ],
+  "series": "concept",
+  "hook_text": "KEYERROR IN PROD",
+  "label": "PYTHON IN 30s",
+  "accent": "#58a6ff",
+  "language": "python"
+ },
+ "brand": {
+  "handle": ""
+ },
+ "timeline": {
+  "duration": 18.802,
+  "hook_end": 2.799,
+  "scenes": [
+   {
+    "index": 0,
+    "type": "code",
+    "start": 2.799,
+    "end": 9.36,
+    "sfx": [
+     [
+      "click",
+      6.012
+     ],
+     [
+      "click",
+      6.071999999999999
+     ],
+     [
+      "error",
+      6.362
+     ]
+    ],
+    "typing": {
+     "start": 3.149,
+     "end": 5.012,
+     "cps": 28,
+     "typo": {
+      "index": 31,
+      "char": "a",
+      "hold": 0.22
+     }
+    },
+    "run": {
+     "cursor": 5.312,
+     "click": 6.012,
+     "lines": [
+      6.362
+     ],
+     "error": 6.362
+    },
+    "focus": {
+     "start": 7.112,
+     "end": 8.76
+    }
+   },
+   {
+    "index": 1,
+    "type": "compare",
+    "start": 9.36,
+    "end": 14.015,
+    "sfx": [
+     [
+      "whoosh",
+      11.665099999999999
+     ]
+    ],
+    "swap": 11.315
+   },
+   {
+    "index": 2,
+    "type": "text",
+    "start": 14.015,
+    "end": 18.802,
+    "sfx": []
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "index": 0,
+   "type": "code",
+   "start": 2.799,
+   "end": 9.36,
+   "sfx": [
+    [
+     "click",
+     6.012
+    ],
+    [
+     "click",
+     6.071999999999999
+    ],
+    [
+     "error",
+     6.362
+    ]
+   ],
+   "typing": {
+    "start": 3.149,
+    "end": 5.012,
+    "cps": 28,
+    "typo": {
+     "index": 31,
+     "char": "a",
+     "hold": 0.22
+    }
+   },
+   "run": {
+    "cursor": 5.312,
+    "click": 6.012,
+    "lines": [
+     6.362
+    ],
+    "error": 6.362
+   },
+   "focus": {
+    "start": 7.112,
+    "end": 8.76
+   },
+   "visual": {
+    "lines": [
+     [
+      [
+       "user",
+       "#e6edf3"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "=",
+       "#ff7b72"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "{",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "name",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       ":",
+       "#e6edf3"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "Asha",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "}",
+       "#e6edf3"
+      ]
+     ],
+     [
+      [
+       "print",
+       "#e6edf3"
+      ],
+      [
+       "(",
+       "#e6edf3"
+      ],
+      [
+       "user",
+       "#e6edf3"
+      ],
+      [
+       "[",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "email",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "]",
+       "#e6edf3"
+      ],
+      [
+       ")",
+       "#e6edf3"
+      ]
+     ]
+    ],
+    "highlight": [
+     2
+    ],
+    "filename": "main.py",
+    "label": null,
+    "run": [
+     {
+      "text": "KeyError: 'email'",
+      "error": true
+     }
+    ],
+    "mark": null,
+    "prompt": null
+   },
+   "heading": null
+  },
+  {
+   "index": 1,
+   "type": "compare",
+   "start": 9.36,
+   "end": 14.015,
+   "sfx": [
+    [
+     "whoosh",
+     11.665099999999999
+    ]
+   ],
+   "swap": 11.315,
+   "visual": {
+    "before_lines": [
+     [
+      [
+       "email",
+       "#e6edf3"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "=",
+       "#ff7b72"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "user",
+       "#e6edf3"
+      ],
+      [
+       "[",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "email",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "]",
+       "#e6edf3"
+      ]
+     ]
+    ],
+    "after_lines": [
+     [
+      [
+       "email",
+       "#e6edf3"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "=",
+       "#ff7b72"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "user",
+       "#e6edf3"
+      ],
+      [
+       ".",
+       "#ff7b72"
+      ],
+      [
+       "get",
+       "#e6edf3"
+      ],
+      [
+       "(",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "email",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       ",",
+       "#e6edf3"
+      ],
+      [
+       " ",
+       "#e6edf3"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       "not set",
+       "#a5d6ff"
+      ],
+      [
+       "\"",
+       "#a5d6ff"
+      ],
+      [
+       ")",
+       "#e6edf3"
+      ]
+     ]
+    ],
+    "diff": [
+     {
+      "kind": "del",
+      "tokens": [
+       [
+        "email",
+        "#e6edf3"
+       ],
+       [
+        " ",
+        "#e6edf3"
+       ],
+       [
+        "=",
+        "#ff7b72"
+       ],
+       [
+        " ",
+        "#e6edf3"
+       ],
+       [
+        "user",
+        "#e6edf3"
+       ],
+       [
+        "[",
+        "#e6edf3"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        "email",
+        "#a5d6ff"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        "]",
+        "#e6edf3"
+       ]
+      ]
+     },
+     {
+      "kind": "add",
+      "tokens": [
+       [
+        "email",
+        "#e6edf3"
+       ],
+       [
+        " ",
+        "#e6edf3"
+       ],
+       [
+        "=",
+        "#ff7b72"
+       ],
+       [
+        " ",
+        "#e6edf3"
+       ],
+       [
+        "user",
+        "#e6edf3"
+       ],
+       [
+        ".",
+        "#ff7b72"
+       ],
+       [
+        "get",
+        "#e6edf3"
+       ],
+       [
+        "(",
+        "#e6edf3"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        "email",
+        "#a5d6ff"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        ",",
+        "#e6edf3"
+       ],
+       [
+        " ",
+        "#e6edf3"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        "not set",
+        "#a5d6ff"
+       ],
+       [
+        "\"",
+        "#a5d6ff"
+       ],
+       [
+        ")",
+        "#e6edf3"
+       ]
+      ]
+     }
+    ],
+    "before_label": null,
+    "after_label": null,
+    "filename": "main.py"
+   },
+   "heading": null
+  },
+  {
+   "index": 2,
+   "type": "text",
+   "start": 14.015,
+   "end": 18.802,
+   "sfx": [],
+   "visual": {
+    "text": "Use .get() when a key is optional",
+    "sub": "Use [] when it must exist"
+   },
+   "heading": null
+  }
+ ],
+ "words": [
+  {
+   "word": "One",
+   "start": 0.0,
+   "end": 0.235
+  },
+  {
+   "word": "missing",
+   "start": 0.255,
+   "end": 0.591
+  },
+  {
+   "word": "key,",
+   "start": 0.621,
+   "end": 0.881
+  },
+  {
+   "word": "and",
+   "start": 1.023,
+   "end": 1.258
+  },
+  {
+   "word": "your",
+   "start": 1.279,
+   "end": 1.539
+  },
+  {
+   "word": "whole",
+   "start": 1.561,
+   "end": 1.847
+  },
+  {
+   "word": "request",
+   "start": 1.872,
+   "end": 2.208
+  },
+  {
+   "word": "crashes.",
+   "start": 2.237,
+   "end": 2.599
+  },
+  {
+   "word": "Reading",
+   "start": 3.19,
+   "end": 3.527
+  },
+  {
+   "word": "a",
+   "start": 3.556,
+   "end": 3.74
+  },
+  {
+   "word": "key",
+   "start": 3.756,
+   "end": 3.991
+  },
+  {
+   "word": "that",
+   "start": 4.011,
+   "end": 4.271
+  },
+  {
+   "word": "isn't",
+   "start": 4.294,
+   "end": 4.579
+  },
+  {
+   "word": "there",
+   "start": 4.604,
+   "end": 4.89
+  },
+  {
+   "word": "raises",
+   "start": 4.914,
+   "end": 5.225
+  },
+  {
+   "word": "a",
+   "start": 5.252,
+   "end": 5.436
+  },
+  {
+   "word": "KeyError.",
+   "start": 5.452,
+   "end": 5.839
+  },
+  {
+   "word": "In",
+   "start": 6.573,
+   "end": 6.782
+  },
+  {
+   "word": "an",
+   "start": 6.801,
+   "end": 7.01
+  },
+  {
+   "word": "API",
+   "start": 7.028,
+   "end": 7.263
+  },
+  {
+   "word": "handler,",
+   "start": 7.283,
+   "end": 7.645
+  },
+  {
+   "word": "that's",
+   "start": 7.797,
+   "end": 8.107
+  },
+  {
+   "word": "a",
+   "start": 8.134,
+   "end": 8.318
+  },
+  {
+   "word": "five",
+   "start": 8.334,
+   "end": 8.595
+  },
+  {
+   "word": "hundred.",
+   "start": 8.617,
+   "end": 8.979
+  },
+  {
+   "word": "Use",
+   "start": 9.36,
+   "end": 9.595
+  },
+  {
+   "word": "get,",
+   "start": 9.616,
+   "end": 9.876
+  },
+  {
+   "word": "with",
+   "start": 10.018,
+   "end": 10.278
+  },
+  {
+   "word": "a",
+   "start": 10.301,
+   "end": 10.485
+  },
+  {
+   "word": "default.",
+   "start": 10.501,
+   "end": 10.863
+  },
+  {
+   "word": "A",
+   "start": 10.894,
+   "end": 11.078
+  },
+  {
+   "word": "missing",
+   "start": 11.094,
+   "end": 11.43
+  },
+  {
+   "word": "key",
+   "start": 11.46,
+   "end": 11.694
+  },
+  {
+   "word": "returns",
+   "start": 11.715,
+   "end": 12.051
+  },
+  {
+   "word": "the",
+   "start": 12.08,
+   "end": 12.315
+  },
+  {
+   "word": "default",
+   "start": 12.336,
+   "end": 12.672
+  },
+  {
+   "word": "instead",
+   "start": 12.701,
+   "end": 13.037
+  },
+  {
+   "word": "of",
+   "start": 13.067,
+   "end": 13.276
+  },
+  {
+   "word": "crashing.",
+   "start": 13.294,
+   "end": 13.681
+  },
+  {
+   "word": "Use",
+   "start": 14.015,
+   "end": 14.25
+  },
+  {
+   "word": "get",
+   "start": 14.27,
+   "end": 14.505
+  },
+  {
+   "word": "when",
+   "start": 14.525,
+   "end": 14.785
+  },
+  {
+   "word": "a",
+   "start": 14.808,
+   "end": 14.992
+  },
+  {
+   "word": "key",
+   "start": 15.008,
+   "end": 15.243
+  },
+  {
+   "word": "is",
+   "start": 15.263,
+   "end": 15.472
+  },
+  {
+   "word": "optional.",
+   "start": 15.491,
+   "end": 15.878
+  },
+  {
+   "word": "Use",
+   "start": 15.911,
+   "end": 16.146
+  },
+  {
+   "word": "square",
+   "start": 16.167,
+   "end": 16.477
+  },
+  {
+   "word": "brackets",
+   "start": 16.504,
+   "end": 16.866
+  },
+  {
+   "word": "when",
+   "start": 16.898,
+   "end": 17.158
+  },
+  {
+   "word": "it",
+   "start": 17.18,
+   "end": 17.39
+  },
+  {
+   "word": "must",
+   "start": 17.408,
+   "end": 17.668
+  },
+  {
+   "word": "exist.",
+   "start": 17.691,
+   "end": 18.002
+  }
+ ],
+ "captions": [
+  {
+   "text": "One missing key,",
+   "start": 0.0,
+   "end": 1.023
+  },
+  {
+   "text": "and your whole",
+   "start": 1.023,
+   "end": 1.872
+  },
+  {
+   "text": "request crashes.",
+   "start": 1.872,
+   "end": 2.749
+  },
+  {
+   "text": "Reading a key",
+   "start": 3.19,
+   "end": 4.011
+  },
+  {
+   "text": "that isn't there",
+   "start": 4.011,
+   "end": 4.914
+  },
+  {
+   "text": "raises a KeyError.",
+   "start": 4.914,
+   "end": 5.989000000000001
+  },
+  {
+   "text": "In an API",
+   "start": 6.573,
+   "end": 7.283
+  },
+  {
+   "text": "handler, that's a",
+   "start": 7.283,
+   "end": 8.334
+  },
+  {
+   "text": "five hundred.",
+   "start": 8.334,
+   "end": 9.129
+  },
+  {
+   "text": "Use get, with",
+   "start": 9.36,
+   "end": 10.301
+  },
+  {
+   "text": "a default. A",
+   "start": 10.301,
+   "end": 11.094
+  },
+  {
+   "text": "missing key returns",
+   "start": 11.094,
+   "end": 12.08
+  },
+  {
+   "text": "the default instead",
+   "start": 12.08,
+   "end": 13.067
+  },
+  {
+   "text": "of crashing.",
+   "start": 13.067,
+   "end": 13.831
+  },
+  {
+   "text": "Use get when",
+   "start": 14.015,
+   "end": 14.808
+  },
+  {
+   "text": "a key is",
+   "start": 14.808,
+   "end": 15.491
+  },
+  {
+   "text": "optional. Use square",
+   "start": 15.491,
+   "end": 16.504
+  },
+  {
+   "text": "brackets when it",
+   "start": 16.504,
+   "end": 17.408
+  },
+  {
+   "text": "must exist.",
+   "start": 17.408,
+   "end": 18.151999999999997
+  }
+ ],
+ "audio": null
+}
